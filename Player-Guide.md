@@ -18,6 +18,22 @@ has not been set up for it — ask a server administrator.
 
 When the queue fills, the bot starts the match and tells you what to do next.
 
+```mermaid
+flowchart LR
+    A[Join with /add] --> B[Queue fills]
+    B --> C{Ready check enabled?}
+    C -->|Yes| D[Confirm Ready]
+    C -->|No| E[Teams are formed]
+    D -->|Everyone ready| E
+    D -->|Decline or timeout| X[Match cancelled]
+    E --> F{Map vote enabled?}
+    F -->|Yes| G[Vote for a map]
+    F -->|No| H[Play the match]
+    G --> H
+    H --> I[Both teams report]
+    I --> J[Result and ratings recorded]
+```
+
 ---
 
 ## Joining and leaving

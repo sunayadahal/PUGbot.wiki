@@ -4,7 +4,7 @@
 
 The PostgreSQL schema: what each table holds, why it is shaped that way, and
 which constraints carry real weight. The authoritative definition is
-[`migrations/0001_initial.sql`](../migrations/0001_initial.sql).
+[`migrations/0001_initial.sql`](https://github.com/sunayadahal/PUGbot/blob/main/migrations/0001_initial.sql).
 
 ## Design rules
 

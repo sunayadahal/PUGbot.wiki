@@ -4,8 +4,8 @@
 
 This document describes PUGbot's software architecture for developers,
 reviewers, and operators who need to reason about behaviour beyond the API
-reference. It follows the ISO/IEC/IEEE 42010 pattern: stakeholders, their
-concerns, and a viewpoint addressing each.
+reference. It is organised around the people who use or maintain the system,
+their concerns, and the architectural decisions that address them.
 
 ## Stakeholders and concerns
 

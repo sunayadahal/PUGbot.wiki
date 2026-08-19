@@ -1,57 +1,28 @@
-# PUGbot documentation set
+# PUGbot documentation
 
 ## Scope of this document
 
-This page indexes PUGbot's documentation and records the content model it
-follows. It is the entry point for readers and the reference for anyone adding
-a document.
-
-## What the ISO standards actually govern
-
-There is **no ISO standard for source-code comment or rustdoc syntax**. Comment
-style in this repository follows Rust community convention, enforced
-mechanically (see [Enforcement](#enforcement)).
-
-The ISO/IEC/IEEE standards that *are* relevant govern documentation as a
-product and as a process — which documents must exist, what content each
-carries, and how they are managed:
-
-| Standard | Subject | How it is applied here |
-| --- | --- | --- |
-| ISO/IEC/IEEE 15289 | Content of life-cycle information items | Defines which information items this set provides and the content each must carry. Mapped in the table below. |
-| ISO/IEC/IEEE 26511 | Requirements for managers of information for users | Governs this plan: ownership, review, and the change rule below. |
-| ISO/IEC/IEEE 26512 | Requirements for acquirers and suppliers of information for users | Informs the audience analysis that splits the player guide from the administrator guide. |
-| ISO/IEC/IEEE 26513 | Requirements for testers and reviewers of information for users | Informs the verification approach: documented behaviour is asserted by tests where it can be. |
-| ISO/IEC/IEEE 26514 | Design and development of information for users | Governs the structure of the user-facing guides: task orientation, consistent section pattern, worked examples. |
-| ISO/IEC/IEEE 42010 | Architecture description | Governs the architecture document: stakeholders, concerns, and viewpoints. |
-| ISO/IEC/IEEE 12207 | Software life-cycle processes | Context for which information items a project of this size needs at all. |
-
-**This is an alignment claim, not a conformance claim.** No conformance
-assessment has been performed, and several information items that a full 15289
-application would require — a quality-assurance plan, a configuration-management
-plan, an acquisition record — are deliberately absent because they do not apply
-to a single-repository project with no external acquirer. The claim made here is
-narrower and checkable: each document below carries the *content* that 15289
-specifies for its information-item type.
+This wiki explains how to play, configure, operate, and develop PUGbot. Start
+with the guide that matches what you want to do.
 
 ## The document set
 
-| Document | 15289 information item | Audience |
-| --- | --- | --- |
-| [`../README.md`](https://github.com/sunayadahal/PUGbot/blob/main/README.md) | Software product overview; installation information | Everyone; first-time operators |
-| [`architecture.md`](Architecture) | System/software architecture description (42010 viewpoints) | Developers, reviewers |
-| [`player-guide.md`](Player-Guide) | User documentation — operation | Players |
-| [`administrator-guide.md`](Administrator-Guide) | User documentation — administration | Server administrators and moderators |
-| [`operations.md`](Operations) | Maintenance plan; operation and support information | Operators running a deployment |
-| [`data-model.md`](Data-Model) | Database design description | Developers, operators |
-| [`traceability.md`](Traceability) | Requirements traceability record; verification results | Reviewers, maintainers |
-| [`glossary.md`](Glossary) | Terminology | Everyone |
-| API reference (`cargo doc --open`) | Software interface description | Developers |
+| I want to… | Read |
+| --- | --- |
+| Understand or install PUGbot | [Project README](https://github.com/sunayadahal/PUGbot/blob/main/README.md) |
+| Join queues and play matches | [Player guide](Player-Guide) |
+| Configure a channel or moderate games | [Administrator guide](Administrator-Guide) |
+| Deploy, monitor, back up, or recover the bot | [Operations runbook](Operations) |
+| Understand the code structure and runtime behaviour | [Architecture](Architecture) |
+| Understand the PostgreSQL schema | [Data model](Data-Model) |
+| Check feature and test coverage | [Requirements traceability](Traceability) |
+| Look up project terminology | [Glossary](Glossary) |
+| Browse the Rust API | Build it locally with `cargo doc --open` |
 
-## Audience analysis
+## Who the guides are for
 
-Three audiences, deliberately kept in separate documents rather than one manual
-with conditional sections:
+The documentation is separated by audience so readers do not have to filter out
+irrelevant implementation or administration details:
 
 * **Players** want to join a game. They need a handful of commands and no
   concepts. The player guide never mentions ratings mathematics, schemas, or
